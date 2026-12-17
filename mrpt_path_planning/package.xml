@@ -18,7 +18,7 @@
 
   <url type="website">https://github.com/MRPT/mrpt_path_planning</url>
 
-  <license>BSD</license>
+  <license>BSD-3-Clause</license>
 
   <depend>mrpt_path_planning_core</depend>
   <depend>mrpt_path_planning_apps</depend>
